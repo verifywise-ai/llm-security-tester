@@ -1,0 +1,14 @@
+{
+  "name": "llm-security-tester",
+  "version": "1.0.0",
+  "description": "Sample app with intentional LLM security vulnerabilities for testing AI governance scanners",
+  "main": "src/chatbot.js",
+  "scripts": {
+    "start": "node src/chatbot.js"
+  },
+  "dependencies": {
+    "openai": "^4.0.0",
+    "@anthropic-ai/sdk": "^0.20.0",
+    "langchain": "^0.1.0"
+  }
+}
